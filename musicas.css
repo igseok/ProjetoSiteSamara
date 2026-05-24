@@ -1,0 +1,60 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 20px;
+
+  background-color: #e6ccff;
+
+  background-image:
+    linear-gradient(#ffffff33 2px, transparent 1px),
+    linear-gradient(90deg, #ffffff33 2px, transparent 1px);
+
+  background-size: 40px 40px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background-color: #d8b4f8;
+
+  padding: 10px 20px;
+
+  border-radius: 10px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #4b0082;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.menu a:hover {
+  color: #ff1493;
+}
+
+.search input {
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+h1 {
+  color: #4d30ad;
+  font-size: 60px;
+  margin-top: 40px;
+}
+
+.lista {
+  margin-top: 30px;
+  font-size: 22px;
+  color: #3c045f;
+  line-height: 2;
+}
